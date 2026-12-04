@@ -1,0 +1,9 @@
+.env*
+**/.env*
+/.vercel/
+/node_modules/
+/chatbot/
+/contratista/
+/tecnico/
+/seguimiento/
+/data.json

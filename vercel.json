@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/api/:service/:first/:rest*", "destination": "/api/:service/:first?__rest=/:rest*" },
+    { "source": "/chat", "destination": "/chat.html" },
+    { "source": "/panel", "destination": "/panel.html" },
+    { "source": "/tecnico", "destination": "/tecnico.html" },
+    { "source": "/seguimiento/:id", "destination": "/seguimiento.html" }
+  ]
+}
