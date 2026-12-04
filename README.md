@@ -1,6 +1,10 @@
 # Agenda Pluz 
 
-> **Despliegue en Vercel:** ver la sección [Despliegue en Vercel]([#despliegue-en-vercel](https://pluz-demo.vercel.app/) más abajo. `npm start` y los 4 puertos de esta sección son solo para correr la demo en local; en Vercel todo vive en `api/` como funciones serverless respaldadas por Redis.
+La demostración está disponible en [Pluz Demo](https://pluz-demo.vercel.app/).
+
+**Ejecución local:** El comando `npm start` y los cuatro puertos indicados en esta sección se utilizan exclusivamente para ejecutar la aplicación en un entorno local.
+
+**Despliegue en Vercel:** La aplicación utiliza funciones *serverless* ubicadas en el directorio `api/`, respaldadas por Redis.
 
 Cuatro servicios independientes que se comunican entre sí vía HTTP (sin dependencias externas, Node 18+):
 
