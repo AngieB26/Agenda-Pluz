@@ -1,4 +1,4 @@
-# Agenda Pluz · arquitectura separada (hackathon)
+# Agenda Pluz 
 
 > **Despliegue en Vercel:** ver la sección [Despliegue en Vercel]([#despliegue-en-vercel](https://pluz-demo.vercel.app/)) más abajo. `npm start` y los 4 puertos de esta sección son solo para correr la demo en local; en Vercel todo vive en `api/` como funciones serverless respaldadas por Redis.
 
